@@ -23,7 +23,7 @@ public class NginxLogParser implements LogParser {
             "^(\\S+) - (\\S+) \\[([^]]+)] \"([A-Z]+) ([^\"]+) ([^\"]+)\" (\\d+) (\\d+) \"([^\"]*)\" \"([^\"]*)\"$");
 
     private static final DateTimeFormatter DATE_FORMATTER =
-            DateTimeFormatter.ofPattern("dd/MMM/yyyy:HH:mm:ss Z", Locale.ENGLISH);
+            DateTimeFormatter.ofPattern("d/MMM/yyyy:HH:mm:ss Z", Locale.ENGLISH);
 
     @Override
     public Optional<LogEntry> parse(String line) {
