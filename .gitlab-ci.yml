@@ -16,7 +16,7 @@ image: maven:3.9.11-eclipse-temurin-24-noble
   tags:
     - dind
   services:
-    - name: docker:dind
+    - name: docker:29.0.1-dind
       alias: docker
   before_script:
     - echo "$CI_JOB_TOKEN" | docker login gitlab.education.tbank.ru:443 -u gitlab-ci-token --password-stdin
